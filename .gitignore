@@ -1,0 +1,26 @@
+# Secrets: never commit
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+web/dist/
+
+# Local data
+baton.db
+baton.db-*
+
+# Sector worktrees (ai, backend, frontend) live inside the repo folder
+.claude/worktrees/
+.claude/settings.local.json
+.playwright-mcp/
+
+abharticle1.md
+hararticle2.md
+article_*.md
+article.md
